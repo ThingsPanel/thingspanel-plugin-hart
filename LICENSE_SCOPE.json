@@ -1,0 +1,94 @@
+{
+  "first_party_license": "Apache-2.0",
+  "official_license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+  "first_party_files": [
+    {
+      "path": ".dockerignore",
+      "sha256": "61f727586573606c417604e0821906b342e1dc9e50292cbd68bd87fe28386c0e"
+    },
+    {
+      "path": "Dockerfile",
+      "sha256": "df50380d84c836f26d433cf6fbc2da82aa476de762fb5e950ed0372bef1059a9"
+    },
+    {
+      "path": "device-connector.yaml",
+      "sha256": "c0f5aaf2bbc5ff3bc72551811ea6dd3fd7cc8db2177dbb6e8d758cc059101fec"
+    },
+    {
+      "path": "driver.go",
+      "sha256": "0a470f1a9cc75358afe0829d5116dc837637b41b3827469772ede5a8ac8775d1"
+    },
+    {
+      "path": "driver_test.go",
+      "sha256": "b1692402babf886cfb42ad0b63e881d819b7030313e7ed5aedbe3d1ff33ef9b1"
+    },
+    {
+      "path": "forms.go",
+      "sha256": "63f38ed0f0707df30e27ba75f4386d54a28b6484763b0c8c22f11ec68cb38e21"
+    },
+    {
+      "path": "go.mod",
+      "sha256": "4a5a774683c7359258188bb84598580395fca05d32421773a5d129445acc8efe"
+    },
+    {
+      "path": "go.sum",
+      "sha256": "5616b5b72c3b56eb54d1cc7d28a8321cfa347851307149c2fdb0571012692736"
+    },
+    {
+      "path": "live/sim.py",
+      "sha256": "0e8329b058a6e07e4c973896ba5b734b7c4b718d122573f8bd3cc496f051d402"
+    },
+    {
+      "path": "live_test.go",
+      "sha256": "f020c984cdef3ebbe41e84110112f1a4e6286885934e8ace03ef5c808a16b153"
+    },
+    {
+      "path": "main.go",
+      "sha256": "933ecaebc103f71bb1a3efb8d50cad701366a5d2fde3673eb20a06e8c63d3320"
+    },
+    {
+      "path": "plugin-catalog-entry.example.json",
+      "sha256": "381274894a7dddff5c334bc1d313cd332c82e58d296eabcee3490baecf614989"
+    },
+    {
+      "path": "probe.go",
+      "sha256": "ebe6ccda0e94c1ab8d9fdc60a99a17863286b11a2d75c7ca4ccbf50136f81f07"
+    },
+    {
+      "path": "protocol.go",
+      "sha256": "aa8407bc34896a08bb9e7c0bcf5cbeb5e9a9e5a7d56d719154ef1f3a5b3d203c"
+    },
+    {
+      "path": "reconcile.go",
+      "sha256": "6f81cb5fd89ace8c2fdccfd37ffd5c591853981fa26053f7ae0cc1db796a5843"
+    },
+    {
+      "path": "runtime.go",
+      "sha256": "6e764aa54bf98efa80d62c0bfbd5a4ee605a8c32aa708c18026a77f990736476"
+    },
+    {
+      "path": "runtime_test.go",
+      "sha256": "dad417f2119262b09f6b1ca20f6ce6d7ee5a6bb1c928cb79275a2e1cbd81e1cb"
+    },
+    {
+      "path": "scripts/hart_fixture.py",
+      "sha256": "9ffbaf8ef742d28fb0030990c64bcf784bfe6de8c2b12df49eeb2670d3cbf0b4"
+    },
+    {
+      "path": "transport.go",
+      "sha256": "69d40a34a12dd584dfd10cdce755e049df1352555d0b6627ce1ffb82e5dd00dd"
+    },
+    {
+      "path": "transport_test.go",
+      "sha256": "7b2caa43b0591c2e5f6aea00445feb2b26ceba0e345de4040228ffa1e4d90bb2"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "689cc5bca214bb2507802dc846eb098308d346ebfe5b694ac3c9493396aebe0f"
+    }
+  ],
+  "third_party_terms": "Preserved in original license/NOTICE files; schemas/models/generated bindings keep their original license",
+  "sdk": "Maintainer confirmed ThingsPanel ownership and Apache-2.0 decision; pinned v1.1.0 archive metadata is not rewritten",
+  "source_baseline": "432df3714ec7e8718b458be5a1629ce65c58633a",
+  "source_path": "connectors/hart"
+}
