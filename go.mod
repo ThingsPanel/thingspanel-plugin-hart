@@ -1,4 +1,4 @@
-module github.com/ThingsPanel/thingspanel-connector-kit/connectors/hart
+module github.com/ThingsPanel/thingspanel-plugin-hart
 
 go 1.22
 
